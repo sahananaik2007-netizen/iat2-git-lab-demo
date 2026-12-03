@@ -1,1 +1,1 @@
-Version:A
+Version:A+B merged
